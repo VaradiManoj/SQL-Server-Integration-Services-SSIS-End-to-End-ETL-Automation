@@ -1,0 +1,161 @@
+CustomerID,FirstName,LastName,Email,Phone,Gender,DateOfBirth,Address,City,State,PinCode,LoyaltyTier,RegistrationDate,ModifiedDate
+CUST0001,Farhan,Pandey,farhan.pandey32@gmail.com,+91-8309629937,FEMALE,2003-06-19,"616, Sardar Patel Marg",Indore,MP,452139,Silver,2022-07-27,2022-07-27
+CUST0070,Sneha,Raman,sneha.raman88@yahoo.co.in,+91-9461223970,F,1995-09-29,"291, Shivaji Enclave",Bhubaneswar,OD,751913,Silver,2022-11-07,2022-11-07
+CUST0002,Kiran,Desai,kiran.desai73@yahoo.co.in,+91-6119191933,M,1963-12-12,"Flat 30B, 923, Rajaji Road",KOLKATA,WB,700362,Bronze,2022-12-27,2022-12-27
+CUST0003,Geeta,Deshmukh,geeta.deshmukh22@gmail.com,,F,2000-05-17,"632, Ambedkar Colony",Kolkata,WB,700963,Gold,2022-08-14,2022-08-14
+CUST0004,Shreya,Gill,NULL,+91-6294342890,U,1995-03-14,"953, Temple Enclave",Patna,BR,800032,Silver,2022-09-23,2022-09-23
+CUST0005,Sneha,Sharma,sneha.sharma72@gmail.com,+91-7022464534,F,1978-12-10,"Flat 4D, 475, Brigade Layout",Ahmedabad,GJ,380103,Bronze,2023-02-31,2022-03-20
+CUST0006,Zoya,Krishnan,zoya.krishnan23@gmail.com,+91-8518828261,FEMALE,1952-06-19,"Flat 29A, 701, Sardar Patel Colony",Kolkata,WB,700287,Silver,2022-08-07,2022-08-07
+CUST0007,Pradeep,Mukherjee,pradeep.mukherjee15@hotmail.com,+91-7653077882,U,1972-08-22,"793, Lake View Marg",Jaipur,RJ,302208,Platinum,2023-11-13,2023-11-13
+CUST0008,Lakshmi,Agarwal,lakshmi.agarwal3@yahoo.co.in,+91-9416157837,M,1960-05-23,"749, Ambedkar Cross",Lucknow,UP,226804,Silver,2022-06-19,2022-06-19
+CUST0009,  Dev ,Khan,dev.khan99@outlook.com,+91-7951930371,F,1961-10-05,"Flat 37A, 34, Ambedkar Marg",Kochi,KL,682664,Bronze,2023-04-08,2023-04-08
+CUST0010,Ramesh,Chopra,ramesh.chopra65@outlook.com,+91-9385391110,F,1981-08-06,"800, Nehru Nagar",Bengaluru,KA,ABCDEF,Platinum,2022-08-26,2022-08-26
+CUST0011,AISHA,Joshi,aisha.joshi28@outlook.com,+91-8217248609,F,1997-02-03,"938, Temple Layout",Delhi,DL,110108,Gold,2022-12-23,2022-12-23
+CUST0012,Siddharth,Kumar,siddharth.kumar21@outlook.com,+91-8090682145,F,1994-09-16,"514, Nehru Cross",Indore,MP,452601,Gold,2023-06-03,2023-06-03
+CUST0044,Aditya,Mehta,aditya.mehta78@yahoo.co.in,+91-7719637111,M,1971-12-31,"598, Indira Colony",Patna,BR,800386,Gold,2023-07-04,2023-07-04
+CUST0013,Anjali,Shetty,anjali.shetty78@outlook.com,+91-8131943636,M,1970-01-02,"745, Indira Enclave",N/A,MH,411287,Bronze,2022-05-23,2022-05-23
+CUST0000,Jasleen,Dubey,jasleen.dubey99@gmail.com,+91-6262725042,M,1959-03-02,"20, Rajaji Layout",Chennai,TN,600201,Silver,2023-02-08,2023-02-08
+CUST0015,Priya,Deshmukh,priya.deshmukh57@outlook.com,+91-9410721394,M,1997-05-31,"Flat 2C, 723, Nehru Nagar",N/A,KA,560433,Bronze,2022-10-29,2022-10-29
+CUST0016,Shreya,Mehta,shreya.mehta9@hotmail.com,+91-6873769306,F,1963-08-26,"987, Subhash Layout",Patna,BR,800577,Gold,2023-12-20,2023-12-20
+CUST0017,Nikhil,Rathore,john.smith#gmail.com,+91-9664578247,M,1957-01-27,"446, MG Layout",Kochi,KL,682542,Bronze,2023-09-20,2023-09-20
+CUST0018,Rahul,Chauhan,rahul.chauhan97@rediffmail.com,+91-9590748468,M,1969-08-03,"235, Subhash Layout",DELHI,DL,110474,Bronze,2023-05-08,2023-05-08
+CUST0019,Yash,Bhatt,yash.bhatt90@hotmail.com,+91-9634243063,M,19880118,"Flat 2D, 966, Subhash Enclave",Bhubaneswar,OD,751724,Bronze,2023-06-26,2023-06-26
+CUST0020,ANKIT,Solanki,ankit.solanki87@outlook.com,+91-9660013843,M,1995-05-18,"9, Subhash Enclave",Ludhiana,PB,141788,Silver,2023-05-31,2023-05-31
+CUST0021,Kabir,Kumar,kabir.kumar35@yahoo.co.in,+91-9100390878,M,19790602,"841, Residency Road",Bhopal,MP,462857,Bronze,2023-05-14,2023-05-14
+CUST0022,Manoj,Iyer,manoj.iyer39@hotmail.com,+91-8873628393,F,1975-03-25,,Chennai,TN,600451,Silver,2022-07-21,2022-07-21
+CUST0023,Varun,Verma   ,varun.verma78@rediffmail.com,+91-8940403276,F,1999-06-10,"464, Rajaji Layout",Visakhapatnam,AP,530352,Bronze,2022-03-11,2022-03-11
+,Zoya,Jain,zoya.jain80@rediffmail.com,+91-7204383926,F,1961-08-23,"548, Indira Enclave",Visakhapatnam,AP,530789,Silver,2022-08-17,2022-08-17
+CUST0025,Kiran,Gill,kiran.gill88@gmail.com,+91-8792955871,U,1969-03-12,"255, Tilak Cross",Lucknow,UP,226737,Silver,2022-10-01,2022-10-01
+CUST0026,Aarav,Joshi,aarav.joshi8@outlook.com,+91-9491254467,M,1989-06-23,"203, Subhash Marg", Coimbatore ,TN,641276,Bronze,2022-09-24,2022-09-24
+CUST0027,Jasleen,Chopra,jasleen.chopra41@rediffmail.com,+91-7589669357,F,1951-11-01,"454, Shivaji Enclave",Bhubaneswar,OD,751313,Platinum,2022-07-18,2022-07-18
+CUST0028,Aarav,Joshi,aarav.joshi52@rediffmail.com,+91-6968017017,U,1967-02-03,"629, Gandhi Layout",Ahmedabad,Gujarat,380019,Silver,2023-06-03,2023-06-03
+CUST0029,,Malhotra,meera.malhotra54@yahoo.co.in,+91-6171917076,M,1975-08-05,"420, Indira Colony",Chennai,TN,600905,Silver,2022-12-25,2022-12-25
+CUST0030,Mahesh,Mukherjee,NULL,+91-9259424321,M,1975-09-25,"876, MG Enclave",Visakhapatnam,AP,530964,Bronze,2022-02-17,2022-02-17
+CUST0031,Venkat,Kumar,venkat.kumar12@hotmail.com,+91-8057968645,F,1995-12-20,"Flat 33D, 606, Indira Road",Surat,GJ,395278,Gold,"Sep 07, 2023",2023-09-07
+CUST0032,Srinivas,Bansal,srinivas.bansal91@hotmail.com,+91-6273755098,M,1992-10-22,"112, Brigade Nagar",Lucknow,UP,226142,Gold,2022-10-17,2022-10-17
+CUST0033,Varun,Chauhan,varun.chauhan5@gmail.com,+91-8732673384,M,1963-06-30,"312, Tilak Road",Delhi,DL,110527,Silver,2023-08-20,2023-08-20
+CUST0045,Swati,Kapoor,swati.kapoor47@gmail.com,+91-8824404342,F,1983-10-17,"222, Residency Nagar",Chennai,TN,600507,Silver,2022-05-22,2022-05-22
+CUST0034,Deepak,Pandey,deepak.pandey15@rediffmail.com,+91-9776872375,F,09-22-2002,"874, Ambedkar Marg",Hyderabad,TG,500795,Gold,2022-09-24,2022-09-24
+CUST0035,Sneha,Chatterjee,sneha.chatterjee33@hotmail.com,+91-8179496840,M,1988-02-23,"845, Nehru Marg",Nagpur,MH,440061,Silver,2023-07-07,2023-07-07
+CUST0036,Rahul,Desai,rahul.desai14@hotmail.com,+91-7879623432,Female,1988-05-08,"67, Rajaji Layout",Surat,GJ,395533,Silver,2023-01-06,2023-01-06
+CUST0037,AISHA,Raman,aisha.raman88@gmail.com,+91-8088790656,M,1967-01-13,"779, Lake View Nagar",Bengaluru,KA,560952,Silver,2022-07-24,2022-07-24
+CUST0038,Aditya,Ansari,aditya.ansari4@hotmail.com,+91-6802936982,U,1995-09-21,,Bhopal,MP,462351,Bronze,2023-04-01,2023-04-01
+CUST0039,Vivaan,Kumar,vivaan.kumar42@gmail.com,,M,2001-10-10,"636, Lake View Layout",Pune,MH,411161,Silver,2023-12-16,2023-12-16
+CUST0040,Gurpreet,Krishnan,gurpreet.krishnan33@outlook.com,+91-9017804525,M,1957-11-23,"171, Lake View Cross",Patna,br,800495,Bronze,2022-07-30,2022-07-30
+CUST0041,Priya,Rathore,NULL,+91-7372242635,U,1980-06-10,"89, Temple Road",Nagpur,MH,440010,Bronze,2023-03-19,2023-03-19
+CUST0042,Siddharth,Kamath,siddharth.kamath54@yahoo.co.in,+91-6951948051,M,31/31/1990,"553, Residency Nagar",Bhopal,MP,462693,Silver,2023-02-26,2023-02-26
+CUST0043,Riya,Verma,riya.verma51@hotmail.com,500214010,F,2003-07-24,"970, Tilak Cross",Chennai,TN,600621,Silver,2022-05-20,2022-05-20
+CUST0044,Aditya,Mehta,aditya.mehta78@yahoo.co.in,+91-7719637111,M,1971-12-31,"598, Indira Colony",Patna,BR,800386,Gold,2023-07-04,2023-07-04
+CUST0045,Swati,Kapoor,swati.kapoor47@gmail.com,+91-8824404342,F,1983-10-17,"222, Residency Nagar",Chennai,TN,600507,Silver,2022-05-22,2022-05-22
+CUST0046,Imran,Pandey,NULL,+91-6458979357,F,1986-08-05,"532, Nehru Cross",Ahmedabad,GJ,380078,Bronze,2023-03-19,2023-03-19
+CUST0047,Swati,Mishra,swati.mishra53@outlook.com,+91-9822772949,m,1957-08-11,"Flat 39D, 676, Indira Marg",Kochi,KL,682126,Silver,2023-12-05,2023-12-05
+CUST0048,  Meera ,Thakur,meera.thakur43@yahoo.co.in,+91-9075079851,F,1989-10-10,"439, Brigade Colony",Jaipur,RJ,302738,Silver,2023-11-22,2023-11-22
+CUST0049,Jasleen,Chopra,jasleen.chopra75@gmail.com,805744889,F,1963-10-13,"851, Rajaji Nagar",Bhopal,MP,462998,Bronze,2023-04-07,2023-04-07
+CUST0050,Rohan,Verma,jane@,+91-8221083291,F,2000-07-02,"413, Rajaji Colony",Ahmedabad,GJ,380292,Gold,2023-06-20,2023-06-20
+CUST0051,Swati,Nair,swati.nair34@hotmail.com,+91-8936912115,M,1971-01-10,"68, Temple Nagar",Delhi,DL,110088,Silver,2023-07-06,2023-07-06
+CUST0052,Vikram,Mehta,vikram.mehta75@outlook.com,,M,1963-01-08,"Flat 30C, 603, Subhash Enclave",Indore,MP,452486,Gold,2023-09-25,2023-09-25
+CUST0053,Shreya,Chatterjee,shreya.chatterjee74@rediffmail.com,+91-6470663430,F,1988-09-09,"230, Subhash Enclave",SURAT,GJ,395233,Gold,2023-05-12,2023-05-12
+CUST0054,Anjali,kamath,anjali.kamath57@outlook.com,+91-7272622475,U,1970-03-26,"955, Residency Marg",Delhi,DL,110041,Gold,2022-08-02,2022-08-02
+CUST0055,Yash,Sharma,yash.sharma66@gmail.com,+91-8715143849,M,,"468, Lake View Colony",Hyderabad,TG,500487,Bronze,2022-11-09,2022-11-09
+CUST0056,Farhan,Naidu,no-email,+91-8527297480,F,1951-09-03,"715, Subhash Colony",Ludhiana,PB,141071,Silver,2022-07-31,2022-07-31
+CUST0057,Vivaan,Shah,vivaan.shah25@yahoo.co.in,+91-9281335497,F,1955-02-06,"883, Rajaji Layout",PUNE,MH,411887,Bronze,2022-12-21,2022-12-21
+CUST0058,Kabir,Saxena,kabir.saxena83@outlook.com,+91-8472377815,M,1981-11-26,"197, Brigade Cross",Ahmedabad,GJ,380186,Bronze,2023-08-07,2023-08-07
+CUST0059,Amit,subramanian,amit.subramanian57@outlook.com,+91-7878795669,M,1960-07-26,"Flat 24D, 408, Shivaji Road",Kochi,KL,682527,Bronze,2022-08-15,2022-08-15
+CUST0060,Varun,Agarwal,varun.agarwal98@rediffmail.com,+91-9677180866,f,1962-04-06,"934, Nehru Cross",Ludhiana,PB,141967,Gold,2022-04-18,2022-04-18
+CUST0061,Manoj,Sharma,manoj.sharma25@yahoo.co.in,+91-9745849231,m,1999-09-10,"Flat 30D, 422, Gandhi Nagar",Nagpur,MH,440327,Bronze,2022-08-23,2022-08-23
+CUST0062,Kiran,Shetty,kiran.shetty2@outlook.com,+91-6616440921,F,1952-03-05,"285, Subhash Road",Chennai,TN,600909,Gold,2022-06-27,2022-06-27
+CUST0063,Mahesh,Chauhan,NULL,+91-9545016295,U,1997-06-06,"118, Rajaji Road",Patna,BR,800907,Silver,2023-11-05,2023-11-05
+CUST0064,Lakshmi,Krishnan   ,lakshmi.krishnan39@hotmail.com,+91-7139314518,F,1985-09-12,"932, Temple Layout",Ahmedabad,GJ,380700,Silver,2023-04-20,2023-04-20
+CUST0065,Harish,krishnan,harish.krishnan58@rediffmail.com,+91-9661957764,M,1992-09-23,"864, Ambedkar Cross",Mumbai,MH,400573,Bronze,2022-06-08,2022-06-08
+CUST0066,RAMESH,Malhotra,ramesh.malhotra46@hotmail.com,+91-7557611862,M,1999-06-30,"168, Lake View Enclave",Jaipur,RJ,302747,Bronze,2022-11-01,2022-11-01
+CUST0067,Meera,Reddy,meera.reddy18@rediffmail.com,+91-9784246098,M,1953-07-22,"408, Gandhi Nagar", Delhi ,DL,110169,Platinum,2023-10-31,2023-10-31
+CUST0068,Mohammed,Iyer,mohammed.iyer96@rediffmail.com,+91-7889475550,F,1982-04-21,"90, Gandhi Enclave",Surat,GJ,395136,Gold,20220204,2022-02-04
+CUST0069,Sanjay,Rao,sanjay.rao58@yahoo.co.in,+91-8090342395,F,1976-05-12,"419, Subhash Nagar",Hyderabad,TG,500686,Bronze,2022-08-24,2022-08-24
+CUST0070,Sneha,Raman,sneha.raman88@yahoo.co.in,+91-9461223970,F,1995-09-29,"291, Shivaji Enclave",Bhubaneswar,OD,751913,Silver,2022-11-07,2022-11-07
+CUST0071,Divya,Mishra,divya.mishra5@hotmail.com,,M,1971-08-01,"952, Station Cross",Mumbai,MH,400967,Platinum,2022-01-27,2022-01-27
+CUST0072,Imran,Dubey,imran.dubey96@hotmail.com,+91-6389407221,M,1982-01-05,,Kolkata,WB,700203,Bronze,2022-08-19,2022-08-19
+CUST0073,Swati,Deshmukh,maria gmail.com,+91-6223866975,U,1997-05-06,"747, Temple Marg",Surat,GJ,395012,Bronze,2022-05-30,2022-05-30
+CUST0074,Dev,Thakur,dev.thakur52@hotmail.com,606192054,U,1974-11-18,"Flat 3C, 851, Sardar Patel Marg",Surat,GJ,395603,Silver,2022-10-17,2022-10-17
+CUST0075,Sanjay,Ansari,sanjay.ansari33@rediffmail.com,+91-7308118905,F,1978-06-05,"412, Residency Enclave",Visakhapatnam,AP,530446,Gold,2022-05-19,2022-05-19
+CUST0076,  Isha ,Banerjee,isha.banerjee84@gmail.com,+91-6106807912,M,1985-05-16,"485, Subhash Layout",Chennai,TN,600962,Bronze,2022-10-25,2022-10-25
+,Pooja,Siddiqui,pooja.siddiqui60@hotmail.com,+91-6151033374,M,1981-02-07,"Flat 39A, 748, Temple Nagar",Jaipur,RJ,302248,Bronze,2022-04-11,2022-04-11
+CUST0078,Divya,Iyer,divya.iyer62@yahoo.co.in,+91-7668046813,Female,1975-04-25,"154, Ambedkar Enclave",Bhubaneswar,OD,751569,Bronze,2023-01-17,2023-01-17
+CUST0079,  Yash ,Chopra,yash.chopra57@rediffmail.com,+91-7274446476,M,1973-05-22,"205, Ambedkar Enclave",Surat,GJ,395144,Bronze,2022-12-26,2022-12-26
+CUST0080,Ravi,Singh,ravi.singh9@hotmail.com,+91-8967653367,F,1850-01-01,"58, Brigade Nagar",Delhi,DL,110646,Bronze,2022-02-20,2022-02-20
+CUST0081,Dev,qureshi,dev.qureshi53@hotmail.com,+91-6376027618,F,2003-02-03,"936, Residency Marg",Visakhapatnam,AP,530515,Platinum,2023-03-11,2023-03-11
+CUST0082,Karan,Deshmukh,karan.deshmukh41@rediffmail.com,+91-6095522063,F,1971-09-27,"Flat 14B, 515, Station Colony",Kochi,KL,56001,Gold,2023-02-13,2023-02-13
+CUST0083,Farhan,Gill,farhan.gill33@outlook.com,+91-6476813823,Female,1955-04-09,"Flat 26D, 668, Station Marg",Patna,BR,800860,Silver,2023-04-21,2023-04-21
+CUST0084,Riya,Dubey,riya.dubey45@outlook.com,+91-7572798891,M,"Oct 30, 1955","479, Sardar Patel Colony",Mumbai,MH,400814,Silver,2022-06-04,2022-06-04
+CUST0085,Suresh,Bose,suresh.bose32@outlook.com,+91-8887252538,M,1978-05-11,"247, Lake View Marg",N/A,BR,800011,Silver,2023-06-09,2023-06-09
+CUST0086,Vivaan,Bhatt,vivaan.bhatt84@gmail.com,+91-8285532719,M,1967-02-06,"Flat 29D, 434, Sardar Patel Nagar",Ludhiana,Punjab,141385,Silver,2022-10-31,2022-10-31
+CUST0087,Priya,Parekh,priya.parekh74@outlook.com,+91-9727857191,f,2004-05-28,"Flat 7D, 66, Ambedkar Road",Hyderabad,TG,500153,Bronze,2022-05-19,2022-05-19
+CUST0088,Aisha,Das,aisha.das78@outlook.com,+91-9202059749,F,1990-02-24,"Flat 28B, 997, MG Cross",Kolkata,WB,700467,Bronze,2023-04-14,2023-04-14
+CUST0089,  Rekha ,Naidu,rekha.naidu46@gmail.com,+91-9166615817,M,1961-03-07,"630, Temple Marg",Lucknow,UP,226915,Gold,2022-07-26,2022-07-26
+CUST0090,Riya,Subramanian,riya.subramanian53@outlook.com,+91-8902805510,M,1992-05-08,"Flat 34D, 492, Gandhi Layout",Mumbai,MH,400166,Bronze,2023-05-22,2023-05-22
+CUST0091,  Shreya ,Kumar,shreya.kumar13@outlook.com,+91-8398438744,M,1958-09-20,"899, Subhash Marg",Patna,BR,800075,Platinum,2022-04-10,2022-04-10
+CUST0092,Pooja,Tiwari,pooja.tiwari5@rediffmail.com,+91-6644998075,M,1951-11-23,"655, Nehru Road",Ahmedabad,Gujarat,380566,Gold,2023-06-04,2023-06-04
+CUST0093,Sanjay,Mishra,sanjay.mishra87@gmail.com,+91-6634224981,M,1995-03-15,"399, Rajaji Colony",Lucknow,UP,226085,Silver,2022-05-18,2022-05-18
+CUST0094,Shreya,Solanki,shreya.solanki30@rediffmail.com,+91-8426936067,f,1963-07-14,"27, Ambedkar Colony",Patna,BR,800169,Silver,2023-07-30,2023-07-30
+CUST0095,SUNITA,Sen,sunita.sen34@hotmail.com,+91-7454453963,F,2004-11-28,"640, Lake View Enclave",Pune,MH,411621,Gold,2023-04-07,2023-04-07
+CUST0096,Kavita,Varma,kavita.varma91@yahoo.co.in,+91-6488367916,F,1955-07-21,"785, Rajaji Road",Lucknow,up,226898,Silver,2023-09-01,2023-09-01
+CUST0097,Karan,Ghosh,karan.ghosh39@outlook.com,+91-9294921775,M,1998-11-24,"Flat 5A, 188, Shivaji Cross", Coimbatore ,TN,641637,Platinum,2023-08-05,2023-08-05
+CUST0098,Rahul,Agarwal,rahul.agarwal20@yahoo.co.in,+91-9592383249,F,1979-10-05,"838, Lake View Cross",Mumbai,MH,56001,Silver,2023-03-04,2023-03-04
+CUST0099,Tarun,Chopra,tarun.chopra35@rediffmail.com,+91-7307409139,FEMALE,1990-04-13,"134, Station Road",Chennai,TN,600538,Bronze,2023-11-15,2023-11-15
+CUST0100,Anjali,Gill   ,anjali.gill26@hotmail.com,+91-7859370245,M,1985-07-24,"699, Lake View Road",Patna,BR,800793,Gold,2023-09-08,2023-09-08
+CUST0101,Sneha,patel,sneha.patel73@hotmail.com,+91-6667733291,F,1960-07-02,"Flat 2D, 822, Gandhi Nagar",Visakhapatnam,AP,530035,Silver,2023-09-13,2023-09-13
+CUST0102,Neha,Kapoor,neha.kapoor87@yahoo.co.in,+91-7028793020,F,19-Oct-1988,"711, Tilak Nagar",Surat,GJ,395395,Bronze,2022-05-23,2022-05-23
+CUST0103,Siddharth,Menon,siddharth.menon60@yahoo.co.in,+91-8746568154,M,1979-05-13,"491, Brigade Road",Hyderabad,TG,500163,Bronze,2022-06-24,2022-06-24
+CUST0104,Harpreet,Trivedi,harpreet.trivedi5@yahoo.co.in,+91-8794760099,F,28-May-1991,"Flat 38A, 948, MG Colony",Coimbatore,TN,641562,Bronze,2023-01-04,2023-01-04
+CUST0105,HARPREET,Banerjee,harpreet.banerjee5@outlook.com,+91-9581691654,F,2001-10-11,"60, Lake View Cross",Jaipur,RJ,302268,Gold,2023-06-13,2023-06-13
+CUST0106,Deepak,menon,deepak.menon32@gmail.com,+91-8740030584,M,1990-10-26,"Flat 9A, 629, Tilak Road",Coimbatore,TN,641732,Gold,2023-01-02,2023-01-02
+CUST0107,Geeta,Naidu,geeta.naidu83@hotmail.com,+91-8844175383,M,1996-11-14,"Flat 15C, 394, Shivaji Cross",Mumbai,mh,400181,Silver,2023-10-28,2023-10-28
+CUST0108,Rekha,Mukherjee,rekha.mukherjee80@rediffmail.com,+91-8107161546,U,,"Flat 18A, 376, Gandhi Marg",Kochi,KL,682010,Silver,2022-08-28,2022-08-28
+CUST0109,Srinivas,Verma   ,srinivas.verma53@yahoo.co.in,+91-6139543716,M,1978-08-07,"407, Temple Colony",Delhi,DL,110676,Gold,2022-05-01,2022-05-01
+CUST0110,Ishaan,Gupta,ishaan.gupta46@hotmail.com,,F,1950-03-19,"804, Temple Cross",Kolkata,WB,700817,Bronze,2023-12-30,2023-12-30
+CUST0111,Manoj,Gill,manoj.gill25@outlook.com,+91-6757897505,M,1993-01-24,"320, Lake View Road",Ahmedabad,GJ,380455,Silver,2022-10-16,2022-10-16
+CUST0112,Fatima,Dubey,fatima.dubey14@yahoo.co.in,+91-7674402978,M,1995-09-09,"146, Sardar Patel Road",Coimbatore,TN,641436,Silver,2023-02-31,2022-03-04
+CUST0113,Dev,Kapoor,dev.kapoor77@hotmail.com,+91-9209371463,U,"Oct 08, 1987","210, Temple Enclave",Surat,GJ,395148,Bronze,2022-02-13,2022-02-13
+CUST0114,Ananya,banerjee,ananya.banerjee87@gmail.com,+91-8981075111,F,1980-04-21,"526, Rajaji Marg",Ahmedabad,GJ,380547,Platinum,2023-12-11,2023-12-11
+CUST0115,Deepak,Pandey,deepak.pandey49@gmail.com,+91-8878625838,M,1985-08-19,"121, Tilak Layout",Nagpur,MH,440454,Bronze,2023-06-11,2023-06-11
+CUST0116,Srinivas,Agarwal,srinivas.agarwal13@gmail.com,+91-7960971012,M,1989-06-17,"605, Indira Marg", Visakhapatnam ,AP,530420,Silver,2022-01-06,2022-01-06
+CUST0117,Shreya,Gupta,shreya.gupta97@gmail.com,+91-7146080394,F,1958-09-02,"115, Sardar Patel Colony",Pune,MH,411662,Bronze,2023-07-04,2023-07-04
+CUST0118,Tanvi,Subramanian,tanvi.subramanian73@rediffmail.com,+91-9390761780,F,03-16-1966,"330, Brigade Marg",Pune,MH,411006,Bronze,2022-03-08,2022-03-08
+CUST0119,Rohan,Mehta,rohan.mehta11@hotmail.com,+91-7536470626,FEMALE,2004-09-26,"981, Lake View Cross",Nagpur,MH,440705,Silver,2023-12-03,2023-12-03
+CUST0120,Sanjay,banerjee,sanjay.banerjee22@yahoo.co.in,+91-6914882251,F,1984-01-29,"396, MG Enclave",Bhubaneswar,OD,751034,Silver,2023-10-17,2023-10-17
+CUST0121,Isha,Nair,isha.nair39@outlook.com,,M,1974-04-23,"900, Residency Marg",Delhi,DL,110989,Gold,2023-09-14,2023-09-14
+CUST0122,LAKSHMI,Bhatt,lakshmi.bhatt63@yahoo.co.in,+91-9450501277,M,1967-07-03,"314, Residency Layout",Pune,MH,411308,Gold,2022-06-14,2022-06-14
+CUST0123,Fatima,Thakur,fatima.thakur96@yahoo.co.in,+91-8401543827,M,2031-05-12,"814, MG Layout",Chennai,TN,600103,Silver,2023-10-22,2023-10-22
+C-0124,Isha,Nair,isha.nair36@yahoo.co.in,+91-6763760365,F,1961-02-23,"565, Temple Enclave",Kochi,KL,682287,Bronze,2022-05-03,2022-05-03
+CUST0125,Arjun,Saxena,arjun.saxena44@hotmail.com,+91-6614584818,M,1995-09-09,"335, Nehru Marg",Surat,GJ,395062,Silver,28/06/2022,2022-06-28
+CUST0126,Anil,Sen   ,anil.sen45@hotmail.com,+91-9193579893,M,1998-04-25,"Flat 19A, 497, Shivaji Nagar",Pune,MH,411346,Gold,2022-03-08,2022-03-08
+CUST0127,Naveen,Nair,naveen.nair65@gmail.com,+91-6431007182,U,1998-11-03,"Flat 14C, 779, MG Enclave",Jaipur,RJ,302843,Bronze,2022-08-26,2022-08-26
+CUST0128,Naveen,Malhotra,naveen.malhotra21@hotmail.com,598533690,M,1952-06-11,"Flat 14C, 951, Lake View Cross",Kochi,KL,682308,Bronze,2023-04-12,2023-04-12
+CUST0129,ISHA,Banerjee,isha.banerjee18@hotmail.com,+91-7063819079,M,1956-01-05,"462, Residency Cross",Kochi,KL,682078,Silver,2023-12-02,2023-12-02
+CUST0130,Ishaan,Gill,ishaan.gill15@gmail.com,,M,2001-07-07,"785, Indira Marg",Jaipur,RJ,302175,Silver,2022-10-14,2022-10-14
+CUST0131,Sanjay,Subramanian,sanjay.subramanian42@outlook.com,+91-9316576477,U,"Dec 01, 1975","8, Tilak Cross",Pune,MH,411914,Silver,2022-11-19,2022-11-19
+CUST0132,Meera,Solanki,meera.solanki75@yahoo.co.in,+91-7026978394,M,1950-10-17,"Flat 14B, 745, Lake View Colony",Indore,MP,NULL,Silver,2022-06-25,2022-06-25
+CUST0133,Aisha,Qureshi,aisha.qureshi53@outlook.com,+91-6426807452,F,,"297, Nehru Road",Chennai,TN,600961,Bronze,2023-06-19,2023-06-19
+CUST0134,Kavita,Agarwal,kavita.agarwal95@rediffmail.com,+91-9818969721,M,1967-12-22,"123, Shivaji Layout",Coimbatore,tn,641255,Silver,2022-01-27,2022-01-27
+CUST0135,Divya,Nair   ,divya.nair59@hotmail.com,+91-8518229763,U,1980-05-31,"Flat 16B, 373, Station Marg",Patna,BR,800625,Gold,2023-04-29,2023-04-29
+CUST0136,Varun,Qureshi,varun.qureshi26@outlook.com,,F,1980-11-23,"Flat 25D, 798, Residency Marg",Patna,BR,800788,Bronze,2023-10-01,2023-10-01
+CUST0137,Siddharth,Kumar,siddharth.kumar92@outlook.com,+91-7793634529,F,1961-02-16,"913, MG Layout",Indore,MP,452873,Silver,2023-04-28,2023-04-28
+CUST0138,Ravi,Gupta,ravi.gupta26@rediffmail.com,+91-8908732812,M,1980-05-09,"613, Lake View Enclave",Mumbai,MH,400559,Silver,07-26-2023,2023-07-26
+CUST0139,Kabir,Yadav,kabir.yadav89@outlook.com,+91-8010476385,F,0000-00-00,"81, Shivaji Marg",Coimbatore,TN,641599,Silver,2023-04-20,2023-04-20
+CUST0140,Pradeep,Malhotra,pradeep.malhotra18@gmail.com,+91-9494408774,U,1961-06-15,"329, Brigade Cross",Lucknow,UP,226896,Bronze,2023-05-16,2023-05-16
+CUST0141,Meera,Rao,meera.rao42@rediffmail.com,+91-7043680815,M,1963-05-08,"515, Temple Road",Jaipur,RJ,302952,Bronze,2022-06-15,2022-06-15
+CUST0142,  Tarun ,Jain,tarun.jain29@yahoo.co.in,+91-7764433455,F,1955-03-22,"439, Brigade Layout",Coimbatore,TN,641821,Platinum,2022-04-29,2022-04-29
+CUST0143,,Nair,mohammed.nair27@gmail.com,+91-8133382736,F,1996-12-25,"102, Station Cross",Bengaluru,KA,560467,Bronze,2023-06-13,2023-06-13
+CUST0144,Isha,Parekh,jane@,+91-6977722960,F,1995-01-13,"861, Tilak Cross",Bhubaneswar,OD,751770,Silver,2023-12-30,2023-12-30
+CUST0145,  Isha ,Patel,isha.patel60@rediffmail.com,+91-7027085340,F,1973-06-22,"54, Brigade Layout",Ahmedabad,GJ,380676,Bronze,2023-06-05,2023-06-05
+CUST0146,Karan,Joshi,karan.joshi93@outlook.com,+91-6560049314,F,,"Flat 15A, 741, Rajaji Road",Ludhiana,PB,141381,Bronze,2022-01-06,2022-01-06
+CUST0147,Aisha,Desai,aisha.desai96@gmail.com,+91-6043116429,F,1956-07-16,"677, Station Nagar",Pune,MH,NULL,Bronze,2022-09-09,2022-09-09
+CUST0148,Anjali,Siddiqui,anjali.siddiqui61@outlook.com,+91-8510568822,U,31/31/1990,"835, Indira Marg",Ludhiana,PB,141051,Gold,2022-04-07,2022-04-07
+CUST0149,Tarun,Joshi,tarun.joshi89@gmail.com,+91-9924392606,F,1965-03-04,"109, Indira Colony",Pune,MH,411857,Platinum,2023-05-21,2023-05-21
+CUST0150,Harish,Gupta,harish.gupta83@gmail.com,+91-9007623192,F,1953-08-22,"865, Ambedkar Cross",BENGALURU,KA,560040,Platinum,2023-09-10,2023-09-10
+CUST0151,Sanjay,Asari,sanjay.asari8@outlook.com,+91-7308118905,F,1978-06-05,"412, Residency Enclave",Visakhapatnam,AP,530446,Gold,2023-06-27,2023-06-27
+CUST0152,Sneha,Shharma,sneha.shharma72@outlook.com,+91-7022464534,F,1978-12-10,"Flat 4D, 475, Brigade Layout",Ahmedabad,GJ,380103,Bronze,2023-12-18,2023-12-18
+CUST0153,Varun,Agarwwal,varun.agarwwal39@gmail.com,+91-9677180866,F,1962-04-06,"934, Nehru Cross",Ludhiana,PB,141967,Gold,2023-06-02,2023-06-02
+CUST0062,Kiran,Shetty,kiran.shetty2@outlook.com,+91-6616440921,F,1952-03-05,"285, Subhash Road",Chennai,TN,600909,Gold,2022-06-27,2022-06-27
+CUST0154,Aiha,Joshi,aiha.joshi81@hotmail.com,+91-8217248609,F,1997-02-03,"938, Temple Layout",Delhi,DL,110108,Gold,2023-07-30,2023-07-30
+CUST0155,Snha,Chaatterjee,snha.chaatterjee41@yahoo.co.in,+91-8179496840,M,1988-02-23,"845, Nehru Marg",Nagpur,MH,440061,Silver,2023-07-27,2023-07-27
+CUST0156,Meera,Malhhotra,meera.malhhotra45@hotmail.com,+91-6171917076,M,1975-08-05,"420, Indira Colony",Chennai,TN,600905,Silver,2023-12-28,2023-12-28
