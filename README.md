@@ -1,87 +1,119 @@
-# Microsoft SSIS ETL Automation & Data Quality Framework
+# SQL-Server-Integration-Services-SSIS-End-to-End-ETL-Automation
 
-An **SSIS-based ETL automation project** built using Microsoft SQL Server Integration Services (SSIS) and SQL Server to perform data ingestion, transformation, validation, incremental loading, and data quality management.
+### Automated Data Integration & Transformation Using SQL Server Integration Services
 
-## Project Overview
+**Microsoft SSIS** | **SQL Server 2022** | **T-SQL** | **ETL Automation** | **Data Quality**
 
-This project focuses on building an automated ETL framework using Microsoft SSIS to process structured data files and maintain data quality through validation, error handling, and execution logging.
+## 1. Project Overview
 
-Currently, the **Customers module** has been implemented. Additional data modules are planned.
+An SSIS-based ETL automation framework designed to extract, transform, validate, and load customer data from CSV files into SQL Server.
 
-## Technologies Used
+The project implements data cleansing, validation, incremental loading, duplicate handling, conversion error management, and execution monitoring.
 
-- Microsoft SQL Server 2022
-- SQL Server Integration Services (SSIS)
-- Visual Studio 2022
-- SQL Server Management Studio (SSMS)
-- CSV Files
+**Currently implemented: Customers Module.**
 
-## Implemented Features
+## 2. Key Features
 
 - Automated CSV file ingestion using SSIS.
 - Data cleansing and transformation.
-- Data type conversion.
-- Conditional validation and data separation.
-- Valid and invalid record handling.
+- Data type conversion and validation.
+- Valid and invalid record separation.
 - Conversion error handling.
-- Duplicate detection.
-- Incremental data loading.
-- Error logging and audit tracking.
-- Package execution monitoring.
-- File processing status tracking.
+- Duplicate detection and incremental loading.
+- File processing and package execution logging.
+- Error tracking and audit management.
 
-## Project Structure
+## 3. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Microsoft SSIS | ETL development and automation |
+| SQL Server 2022 | Data storage and processing |
+| Visual Studio 2022 | SSIS package development |
+| SSMS | Database management |
+
+## 4. ETL Workflow
+
+```text
+CSV Source Files
+       |
+       v
+SSIS File Ingestion
+       |
+       v
+Staging Table
+       |
+       v
+Data Cleansing & Transformation
+       |
+       v
+Data Type Conversion
+       |
+       v
+Data Validation
+       |
+       +------------------+
+       |                  |
+       v                  v
+ Valid Records      Invalid Records
+       |                  |
+       v                  v
+ Incremental        Error Handling
+ Loading
+       |
+       v
+SQL Server
+       |
+       v
+Execution Logs & Audit Tracking
+```
+
+## 5. Project Structure
 
 ```text
 Microsoft-SSIS-ETL-Automation-Data-Quality/
 │
 ├── SSIS_Project/
-│   ├── Solution File (.sln)
-│   ├── SSIS Project (.dtproj)
-│   └── Customers.dtsx
-│
 ├── SQL_Scripts/
-│   ├── Schema Creation
-│   ├── Table Creation
-│   └── Supporting SQL Scripts
-│
 ├── Sample_Data/
-│   ├── Initial Customer Data
-│   └── Delta Customer Data
-│
 ├── Execution_Results/
 │   └── Customers_Module/
-│       ├── Valid_Records.pdf
-│       ├── Invalid_Records.pdf
-│       ├── Conversion_Errors.pdf
-│       ├── Package_Error_Log.pdf
-│       ├── File_Processing_Log.pdf
-│       └── Package_Execution_Log.pdf
-│
 └── Screenshots/
 ```
 
-## ETL Workflow
+## 6. Execution Results
 
-1. Extract customer data from CSV files.
-2. Load source data into staging tables.
-3. Clean and transform customer records.
-4. Convert source data into appropriate SQL Server data types.
-5. Validate records using conditional logic.
-6. Separate valid, invalid, and conversion-error records.
-7. Handle duplicate records and incremental changes.
-8. Maintain execution logs, error logs, and audit information.
+The repository includes screenshot-based PDF reports demonstrating:
 
-## Execution Results
+- Valid Records
+- Invalid Records
+- Conversion Errors
+- Package Error Log
+- File Processing Log
+- Package Execution Log
 
-The `Execution_Results` folder contains PDF reports with screenshots of the actual Customers package outputs, including validated records, rejected records, conversion errors, and execution logs.
+## 7. Implementation Status
 
-## Project Status
+| Module | Status |
+|---|---|
+| Customers | Implemented |
+| Remaining Modules | Planned |
 
-**Customers Module – Implemented**
+## 8. Future Enhancements
 
-Additional modules and enhancements are planned as part of the framework's ongoing development.
+- Implement additional data modules.
+- Extend incremental ETL processing.
+- Enhance data quality and audit controls.
+- Expand package scheduling and monitoring.
 
-## Purpose
+## 9. Author
 
-This project demonstrates practical implementation of Microsoft SSIS concepts, ETL workflow development, SQL Server integration, data quality checks, and automated data processing.
+**Manoj Varadi**
+
+GitHub: [VaradiManoj](https://github.com/VaradiManoj)
+
+LinkedIn: [Manoj Varadi](https://www.linkedin.com/in/manoj-varadi-184587326/)
+
+---
+
+*Building reliable data integration and data quality solutions using Microsoft SQL Server Integration Services.*
